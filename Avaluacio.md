@@ -23,13 +23,24 @@ Ponderacions:
   * 2 correcte:   el lector té una idea clara, tot i que li queda algun dubte
   * 3 excel·lent: El lector entén perfectament de què estem parlant
 
-| Projecte           | C1 | C2 | C3 | S1 | S2 | S3 | A1 | A2 |
-|--------------------|----|----|----|----|----|----|----|----|
-| BoardSinc          |    |    |    |    |    |    |    |    |
-| HoloTech360        |    |    |    |    |    |    |    |    |
-| MetroCount         |    |    |    |    |    |    |    |    |
-| PackGo             |    |    |    |    |    |    |    |    |
-| RBridge            |    |    |    |    |    |    |    |    |
-| Remote-Smart-Plugs |    |    |    |    |    |    |    |    |
-| SafeTracking       |    |    |    |    |    |    |    |    |
-| WearSafe           |    |    |    |    |    |    |    |    |
+| Esborrany          | C1 | C2 | C3 | S1 | S2 | S3 | A1 | A2 | TOTAL |
+|--------------------|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|------:|
+| BoardSinc          |  3 |  3 |  3 |  3 |  2 |  3 |  3 |  2 |    22 |
+| HoloTech360        |    |    |    |    |    |    |    |    |       |
+| MetroCount         |    |    |    |    |    |    |    |    |       |
+| PackGo             |    |    |    |    |    |    |    |    |       |
+| RBridge            |    |    |    |    |    |    |    |    |       |
+| Remote-Smart-Plugs |    |    |    |    |    |    |    |    |       |
+| SafeTracking       |    |    |    |    |    |    |    |    |       |
+| WearSafe           |    |    |    |    |    |    |    |    |       |
+
+| Sistema            | S1 | S2 | S3 | TOTAL |
+|--------------------|:--:|:--:|:--:|------:|
+| BoardSinc          |    |    |    |       |
+| HoloTech360        |    |    |    |       |
+| MetroCount         |    |    |    |       |
+| PackGo             |    |    |    |       |
+| RBridge            |    |    |    |       |
+| Remote-Smart-Plugs |    |    |    |       |
+| SafeTracking       |    |    |    |       |
+| WearSafe           |    |    |    |       |
